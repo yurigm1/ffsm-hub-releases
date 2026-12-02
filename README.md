@@ -22,10 +22,12 @@ This repository only hosts the downloads. Get `ffsm-hub.nro` from the [Releases]
 - Asks you when a newer FFSM Hub is available; the hub is always first in the list.
 - **Tools** tab: a health check of `/switch/ffsm/` (leftover files of interrupted installs, broken NRO files, the folders of the older
   layout) with a cleanup that only ever removes `.part` / `.bak` files and old NRO copies.
+- **Options** tab: auto check for hub updates (on by default: one request at startup) and auto check for updates on startup (off by
+  default; the saved answers show until you press Refresh). Unchanged answers cost nothing against GitHub's hourly limit.
 - Shows the release page address and notes of each app (no browser needed).
 - Works offline: the installed list always shows; the last answers from GitHub are kept on the SD card.
 
-GitHub allows about 60 requests per hour without logging in; the hub keeps its answers and tells you when the limit is reached.
+GitHub allows about 60 requests per hour without logging in; the hub keeps its answers, asks only whether they changed, and tells you when the limit is reached.
 
 ## Install
 
