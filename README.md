@@ -17,6 +17,11 @@ This repository only hosts the downloads. Get `ffsm-hub.nro` from the [Releases]
 - Shows what is installed in `sdmc:/switch/ffsm/` and which version, and whether a newer one is available (stable and dev builds).
 - Installs or updates one app: the file is downloaded, checked (size and SHA-256) and only then put in place; the old file is kept
   until the new one is verified. Your saves, backups and settings are never touched.
+- Installs the diagnostic builds of an app (a zip of test NROs) and can **uninstall** any installed NRO (only that file; saves, backups
+  and settings stay).
+- Asks you when a newer FFSM Hub is available; the hub is always first in the list.
+- **Tools** tab: a health check of `/switch/ffsm/` (leftover files of interrupted installs, broken NRO files, the folders of the older
+  layout) with a cleanup that only ever removes `.part` / `.bak` files and old NRO copies.
 - Shows the release page address and notes of each app (no browser needed).
 - Works offline: the installed list always shows; the last answers from GitHub are kept on the SD card.
 

@@ -1,12 +1,12 @@
 {
   "apps": [
+    {"app_id": "ffsm-hub", "name": "FFSM Hub",          "game": "This app",                           "releases_repo": "yurigm1/ffsm-hub-releases"},
     {"app_id": "ffxsm",    "name": "FFX Save Manager",  "game": "Final Fantasy X / X-2 HD Remaster",   "releases_repo": "yurigm1/ffxsm-releases"},
     {"app_id": "ffrsm",    "name": "FFR Save Manager",  "game": "Final Fantasy Resonance",            "releases_repo": "yurigm1/ffrsm-releases"},
     {"app_id": "ffprsm",   "name": "FFPR Save Manager", "game": "Final Fantasy I-VI Pixel Remaster",  "releases_repo": "yurigm1/ffprsm-releases"},
     {"app_id": "ff7sm",    "name": "FF7 Save Manager",  "game": "Final Fantasy VII (Original)",       "releases_repo": "yurigm1/ff7sm-releases"},
     {"app_id": "ff8rsm",   "name": "FF8R Save Manager", "game": "Final Fantasy VIII Remastered",      "releases_repo": "yurigm1/ff8rsm-releases"},
     {"app_id": "ff9sm",    "name": "FF9 Save Manager",  "game": "Final Fantasy IX",                   "releases_repo": "yurigm1/ff9sm-releases"},
-    {"app_id": "ff12sm",   "name": "FF12 Save Manager", "game": "Final Fantasy XII: The Zodiac Age",  "releases_repo": "yurigm1/ff12sm-releases"},
-    {"app_id": "ffsm-hub", "name": "FFSM Hub",          "game": "This app",                           "releases_repo": "yurigm1/ffsm-hub-releases"}
+    {"app_id": "ff12sm",   "name": "FF12 Save Manager", "game": "Final Fantasy XII: The Zodiac Age",  "releases_repo": "yurigm1/ff12sm-releases"}
   ]
 }
