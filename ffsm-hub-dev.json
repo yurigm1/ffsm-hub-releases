@@ -1,0 +1,11 @@
+{
+    "name": "FFSM Hub (dev)",
+    "url": "https://github.com/yurigm1/ffsm-hub-releases",
+    "tag": "dev",
+    "assets": [
+        {
+            "name": "ffsm-hub-dev.nro",
+            "path": "/switch/ffsm/ffsm-hub-dev.nro"
+        }
+    ]
+}

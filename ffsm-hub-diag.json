@@ -1,0 +1,11 @@
+{
+    "name": "FFSM Hub (diagnostics)",
+    "url": "https://github.com/yurigm1/ffsm-hub-releases",
+    "tag": "diag",
+    "assets": [
+        {
+            "name": "ffsm-hub-diag.zip",
+            "path": "/switch/ffsm"
+        }
+    ]
+}
