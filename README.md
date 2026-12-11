@@ -26,6 +26,7 @@ This repository only hosts the downloads. Get `ffsm-hub.nro` from the [Releases]
   default; the saved answers show until you press Refresh). Unchanged answers cost nothing against GitHub's hourly limit.
 - Shows the release page address and notes of each app (no browser needed).
 - Works offline: the installed list always shows; the last answers from GitHub are kept on the SD card.
+- **Diagnostics** tab: send a report to the maintainer's relay service, or save it to the SD card (see "Diagnostics and privacy").
 
 GitHub allows about 60 requests per hour without logging in; the hub keeps its answers, asks only whether they changed, and tells you when the limit is reached.
 
@@ -49,6 +50,15 @@ All FFSM apps share the folder `sdmc:/switch/ffsm/`; the hub keeps its own files
 Open **FFSM Hub** from sphaira or the homebrew menu. The **Apps** tab lists the apps; press A on one to see its versions and to
 install or update it. **Refresh** asks GitHub again. Press + to quit.
 
+## Diagnostics and privacy
+
+The **Diagnostics** tab is always available and needs no configuration. "Send diagnostics" uploads one zip to the maintainer's
+relay service. It contains: the hub version, the firmware version, Atmosphere crash and fatal reports of the **last 24 hours**
+(those folders can also hold reports of other homebrew) and the app log. **Screenshots are opt-in** (a toggle, off by default)
+and the e-mail address is **optional**. The hub keeps no saves, so there is nothing else to read. The relay keeps a report for
+60 days; only the developer can read it. If the upload fails, the app saves the same zip to the SD card and shows the path, so
+you can attach it to an issue instead. The app never shows the private issue URL.
+
 ## License
 
-GPL-3.0-or-later, see [LICENSE](LICENSE).
+MIT, see [LICENSE](LICENSE).
